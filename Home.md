@@ -8,7 +8,7 @@ First time install:
 
 To update with last changes execute this alias:
 *   reinstall
-This will download last .bash_aliases and commonwords.txt dictionary
+This will download last .bash_aliases and commonwords.txt dictionary, and reload aliases in current terminal
 
 Available aliases:
 
