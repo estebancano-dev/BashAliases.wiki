@@ -13,7 +13,9 @@ This will download last .bash_aliases and commonwords.txt dictionary
 Available aliases:
 
 ## subdomains
-makes initial recon of the domain (and its subdomains)
+### Given a domain name, scans for subdomains, tries to resolve them, shows web services, check for alive ones and makes portscan
+
+**Tools Used**: assetfinder, subfinder, sublist3r, amass, massdns, httprobe, nmap, masscan
 
 **usage**: subdomains example.com
 
